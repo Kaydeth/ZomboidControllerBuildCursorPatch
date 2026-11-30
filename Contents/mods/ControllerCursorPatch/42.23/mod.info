@@ -2,6 +2,7 @@ name=Controller Build Cursor Patch
 poster=poster.png
 icon=icon.png
 id=ControllerBuildCursorPatch
+description=THIS MOD NOW DOES NOTHING IN VERSION 42.23. YOU SHOULD DELETE IT <LINE> <LINE>
 description=This mod is safe to add or remove from a save at any time. <LINE> <LINE>
 description=This mod patches a bug in 42.22.2.  <LINE>
 description=When trying to build with a controller from the build menu or other various actions, the accept button (A or X) will do nothing. <LINE> <LINE>

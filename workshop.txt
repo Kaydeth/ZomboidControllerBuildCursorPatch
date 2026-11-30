@@ -1,6 +1,7 @@
 version=1
 id=3838201094
 title=Controller Build Cursor Patch
+description=This issue has been fixed in 42.23. This mod will disable itself automatically when you update to 42.23.
 description=This mod is safe to add or remove from a save at any time.
 description=
 description=This mod patches a bug in 42.22.2.
