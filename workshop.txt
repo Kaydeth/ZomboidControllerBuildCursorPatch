@@ -1,0 +1,17 @@
+version=1
+id=3838201094
+title=Controller Build Cursor Patch
+description=This mod is safe to add or remove from a save at any time.
+description=
+description=This mod patches a bug in 42.22.2.
+description=When trying to build with a controller from the build menu or other various actions, the accept button (A or X) will do nothing.
+description=
+description=This mod fixes at least the following actions:
+description=building
+description=cut down tree
+description=gardening actions
+description=farming actions
+description=place item
+description=destroy (sledgehammer)
+tags=Build 42;QoL
+visibility=public
